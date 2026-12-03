@@ -1,68 +1,26 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0">
   <channel>
-    <title>Daily News [01:03 JST]</title>
+    <title>Daily News [05:31 JST]</title>
     <link>https://github.com</link>
     <description>AI・医療・地域ニュースの自動一覧フィード</description>
     <item>
-      <title>🤖 AI最新トレンド [01:03]</title>
-      <description>- &lt;a href='https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BeHE5MGNENUtIVFRTSC0tbFIxRTVrblRPWjRzZGQyYXpZZkpIa3JJM181ZnBTQXJaSkJnaTNtMW5nVk5uTTV2aHFXd3A1RUFVT2VZZFhFNUpSdktWeEQ4bk5lSWQxUQ?oc=5' target='_blank'&gt;プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方 - キーマンズネット&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE1qaTgyRFVvcGhRREVFZnUwaDEyeDFrZE5IZm0wNGFDMXhObjN1NHRXS3kyV0lDbFFvYVVGdHhiZURBTGlmQS1VcFdWRnJESWg3a2dXZFJOSHNQNHdUTWFJQjNiUUMxTjN3d2ZybzVOTWp6X2c0M214OVp3VndNS28?oc=5' target='_blank'&gt;アンソロピック、アップルウォッチ版「Claude」提供開始。音声会話に対応（あたらしい経済） - Yahoo!ニュース&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3ZWJhSlJLUExudXVPTnZSSG51bTFZaGpuanRRcGZfcks5d1lVaTQ1NWU4ZE1OSlpTVEVLeHBpVlJYRm9CUXJxMTVSQlFUbnhJZzRRSmtCal9MeFFRWnVSdEZQaXpYdw?oc=5' target='_blank'&gt;生成AI社員研修、70コース・795レッスンを無料提供 社員の進捗も無料で管理 - キーマンズネット&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMickFVX3lxTE5yMEFYOVAxUTJfYUlxZXBZMHZndnFVcU9wRnFpMDJBNG5tb0RHMFVyM0F1Um1ST01xMHl1MmEtdVVaUnpfQU5jNm1wRVRhcHVYOXc5WDlsV1M4S2VPd0NKd0JGMXk3Mlp3TTU1YUxpRGI0Zw?oc=5' target='_blank'&gt;MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？ - ITmedia&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE1BSGU5Y2NTLTI2SWRDYndSaXJDTms1TTBITW9tVTFCbHljZTZobkVfa0ZmSDl4aVF3TG9HNTJERi1aWko4OGxja3ctMk11RmRGbkVPQldVU0Y1RGh0Q2g4X0JYZkpLYkZ3eHJROFBpLVhvV3c5VUU1bm42QUVjY00?oc=5' target='_blank'&gt;日本のAI企業Sakana AI、ChatGPT風スマホアプリ無料公開--中国発のAIモデルなど活用 - Yahoo!ニュース&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTFBNMG5UcktKeTFCZ1JHQVpncFpmRk82c0FILUpuYTJrSTVOclI1Xy10XzRiRHBkMlRNY2Q2V19qYTltQjNDRGNLVFJ6X2pSWUxRYWZxWm5PNEdLWi1hTGt6ZXhCNVM3SGloR1FPNUZ6RFZQOUVfS1RIa1NrbFdiaTA?oc=5' target='_blank'&gt;AIコーディングツール「Cursor」が「Grok Build」に、エージェント画面を刷新（窓の杜） - Yahoo!ニュース&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE1KNmxoVDh0VU5jcGxkVm5ZU2Z6OWx5SXFBQ0JZeGZ5Q2tWMkxBT0Zydl9VTWZzWHk4VjJ0UDVLbDMtSTVIbnJ3QVliTU5yTl9ISDlSSDAzNl9mU0NCaUJaRlB0cGV6WnlmSTdLa00tNEs2RTQxRFd5MENqNjkwcEk?oc=5' target='_blank'&gt;なぜ本番導入の直前に挫折…？銀行のAI活用「ほぼPoC死」する“3つの理由”とその対策（ビジネス＋IT） - Yahoo!ニュース&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE5MeVN6S0Y2SnFwNWUxai1HVlhmdzBfMHdqLVVBREczWHZiTURUX1JBQjhZQ0ZOeEdJSV9vNE5keFVZT3hrcGNaLUFFcVhyelF6UWtWMHJOX24tUVB3T1FRWGNGTnM2X0FkZEUxVVE3aWU1U2xxNHpsYjd4cHhwUEE?oc=5' target='_blank'&gt;ブラックフライデーとAI：Adobeを解約しようとしたら、年額8万円が3万5000円になった話（テクノエッジ） - Yahoo!ニュース&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMibEFVX3lxTFBDTG9WVHg5b1BGVXFYRkdqdkViOThweEZjLWoyWGFiQXliV2tmZ3ZwNkZsSlVld1c4d19NYjhEa0I1OTJTMTdkMG5hdUdOdl81SE02WktYOEgwN1VWdElsOXJTLVZxZ2xOYW54Rg?oc=5' target='_blank'&gt;「チャピる」「ギュられる」って何？ 今年流行った「就活用語」にAI関連ワード マイナビ調査 - ITmedia&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiakFVX3lxTFA1S3BMVVJaOFdhdlNoLUZtU2FsdkJiX0V3SnplNC1VWm8xdW5tN0oxdzhxRG5OdGdvcUtNRHB4Y19zT2JQVnRST2dVTUZJQWdYLXFWVTQ4UERWWW10cjViNmUyR1JfZzN4UHc?oc=5' target='_blank'&gt;Google、アカウントの誤凍結対策を強化 AI利用による停止騒動を受け、SMS認証を拡大 - ITmedia&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE5XaUx3cHhtNHZLdGNFN0JLTC1IMXlDc2ZGT0VnQUpGU2tNTlVFOXBkQlo2NHB6WUdzSm4tT1V1TDB1RHNydXhWYW5EZ0hpRzN4WS0xSEFfdExWck1sT1I4Y2w2VjdBZU1Ldzhvak16dy1ZbFFBcE5INElBSEtJRkU?oc=5' target='_blank'&gt;三菱UFJ、全従業員がAIを使いこなす企業へ変革 AWSと連携 - Yahoo!ニュース&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE9CUlZQNllSZ0dQZ1FubVBLeHh4NG1YQ0tLNzBRb2p3YnBYd1NhZXBLYVVTMzhZYVVETS1xLUpELTctMkFWcThCYnl5dk9FTHo2TWRVaWs1WEN2bXMyX042eFA1WHFIajM5MFNHVmdDbUhGZ0hiX0N0Q1N4MjVmZGs?oc=5' target='_blank'&gt;公開サイトやVPN装置に「外から入れるか」をAIで検証、OpenAIの技術でSB OAI Japanが診断サービス（テクノエッジ） - Yahoo!ニュース&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE5tZFR6R29HbUlpcTBvRzNaeDIzbkJEQ2YxVXFZOHRrZVFtR19zWTBlUWtyQ3VhYTBjWk1GemdpMUd4MzBUdXlYSVBCMkxqNFNGSUpXdUNPLVVJZl9Mem5XZkkyQjcwUi1nbExTMFBQblNLMFJESGwyOHZibFQtcUk?oc=5' target='_blank'&gt;オックスフォードの「今年の言葉」はAI製プロパガンダを指す「スロパガンダ」 - Yahoo!ニュース&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE9lMHhObmlXNnFldEl5R05RdnByNS12ejVYVVZfTkNLV3JmZ2xFZXEtd2RsTC02S2w3OG5ScENMTm1Pb3Nxc25vQ3l3OWY1b1ZFREwtTGRZYktUVW9NSHhNUThUdVdmOXFQMjRseGQ0dUR1TVgtVFdWOW9HQ1ZweXM?oc=5' target='_blank'&gt;好みの写真を選ぶだけで「理想の家」をAIが提案 SUUMOが無料アプリ - Yahoo!ニュース&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiakFVX3lxTE5uM2ZfNC1xdWpJcm54dGh1cWg3VDY1eDdHRTByY0QzV3hMWGwzb1hRSDJzb1RBaWRIY3Z4OEstUjIyV1dMbnJGQVpCT1Q1S1RmMUNqT0l0SEJRUXg4RklMWVVKeVd1YjhoSkE?oc=5' target='_blank'&gt;Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に - ITmedia&lt;/a&gt;</description>
-      <guid isPermaLink="false">news-ai-1796227417</guid>
-      <pubDate>Wed, 02 Dec 2026 16:03:37 GMT</pubDate>
+      <title>🤖 AI最新トレンド [05:31]</title>
+      <description>直近に新規のニュースはありませんでした。</description>
+      <guid isPermaLink="false">news-ai-1796329875</guid>
+      <pubDate>Thu, 03 Dec 2026 20:31:15 GMT</pubDate>
     </item>
     <item>
-      <title>🏥 医療・ゲノム・病理・検体検査 [01:03]</title>
-      <description>- &lt;a href='https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSEg3UnlPR0RCeWIwN0kwYTZ1NVlySUdzanJORWpkTXZxZnIxNko3UVNNbHRzQTdmN0FsOWZaVG1IYVk2UkhsYWN3ZU5FYk1jZllpNXRMY1BaM2JselZDSW83ekhFMGZqQTRDSExrcE9qSFpWVkVESnFGX29ESnJ2SkxabEgzZGpE?oc=5' target='_blank'&gt;病理画像解析ソフトウェア（利用ライセンス） 一式にかかる事前確認公募 - 国立がん研究センター&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HZ0c1Qkl4NjJSU1N5Q01FLUlkb3ZxbjJIWnhoVmprUVZ2RDNVUWp1YTEtVk5mNjdsenU5V0pydGluTlJyaGJ4N3VCZ3E5SkhVU05GZGJwWTFITjhWeWc?oc=5' target='_blank'&gt;遺伝子検査「Genovision PGx®」の結果を、 ミナカラのオンライン服薬指導で活用できる取り組みを開始 - 福井新聞社&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTFBfNnNOQUVLUWtReDVSSlVySlpUS3FiSFNHblQ4LW1sTmgzSnlxemQzNVFfd0tmMUhxTVpTckhLbDRnY3RQZ2NNREYzaXJUajhxcE9fODBmOTd1NWxwcHprck84RWlxOXMtQnptLXBNMzFkb2RZLWFSZTg3VzFVZWs?oc=5' target='_blank'&gt;親たちは遺伝子検査を利用して、子供たちの教育の進路を選択している。 - Vietnam.vn&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJUHVhZk8yQXFkVC1jNVhUQ1N2Yk1NVC1HSGl0Z0QxdmlLaW9WRF93ZDJlMWtSRW1FQXFqWlFHNnN2VGM2bldCS3IwaTE1dUpiZ3RxVg?oc=5' target='_blank'&gt;PFAS蓄積確認の血液検査、四日市で採血始まる 市民団体が県内初実施 - 中日新聞Web&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zeFRQVVpFMVdONzR0YkpiUkR6WkZpb2NyOTNsdXVVWXRzeGdSRlJfb3lOVGdUc0pGdjcxWG5vR2U1VkUwbG5GLXBLQWhuaW9mMUhTSDFRRlZKRzNXZnVvSWFnTUlBNmh4?oc=5' target='_blank'&gt;【ベルギー王子の隠し子】出自を公表した安堵感と称号だけの気楽さ - 読売新聞&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tRGF4emFuU0ZCOTM5bnFCbGFfcnNNcUNyWXMzNER0ZG02dnEzZGUtVUEzY05NTXN6cXV1ZGU3d1lWRFpBRHM5bGh2RWZQWTVMcndYcVZGX2I4N2xHMHJz?oc=5' target='_blank'&gt;遺伝子検査「Genovision PGx®」の結果を、 ミナカラのオンライン服薬指導で活用できる取り組みを開始 - 千葉テレビ放送株式会社&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMidEFVX3lxTFBzVHFteTNuNzBraEwyY2E3XzcwcmVMX2tGN01aVndDakhrbW1xSHltazZkc3BKWVM5WHR0R1dLaEZCOUttc2l0NXdUVFBUV2RhSGZTMHRzcC0zVFN0a0hCcU1icEtjdnl3SmgtSXR3bTZpb1Q1?oc=5' target='_blank'&gt;台湾の感染症遺伝子検査大手アジア準訳、12月8日に台湾店頭市場へ登録へ 参考価格55台湾ドル、2029年の日本保険適用を目指す - BigGo ファイナンス&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYYndJNzhVMXFSLXN4aUZlanhLRHA5ejlpbnRzTXRrbmd6TFVXRWpRcnFxSWlCZG9TY29rR0k1RHlVU1VOd0xmcE9BZw?oc=5' target='_blank'&gt;PFAS蓄積確認の血液検査、四日市で採血始まる 市民団体が県内初実施 - 47NEWS&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1kwU0FVM1lFNUhZVExmblRCMVBkb0piMEJMbzNWVzlSNnZQV19oSzJPdGxmZXM0ajJSRlJqa2NpWTJWcVBsZ3UwR3Q1S3lRSE5aQmVqRWExckYxWk9lbWJMXzNheVdFSG5wWGp1bGNKcU1Zd29qSllhVE03ZlNzSC0tR1ozVEFP?oc=5' target='_blank'&gt;アストロサイトがパーキンソン病病理の進展を促す可能性 ～原因タンパク質凝集の仕組み解明、新たな治療法開発に期待 - 北海道新聞デジタル&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMie0FVX3lxTE9IVjkxNUxKcWk5WUFEd1A4RmNpZk0wWjV3aTBrdDlqYlRMemxwUWFsc2p0a0xBN0tyVE42dkUzT052OEVncm55WTRmNnhZRC1Pb1pZU1lldWN4a1F3VHhKcWdEWFI5djJlc1oxQ0pVeE9DTklJNGMzOXZ4OA?oc=5' target='_blank'&gt;令和9年度 北区役所会計年度任用職員（専門職：保健師、助産師、看護師、歯科衛生士、栄養士、保育士、臨床検査技師）登録者募集 - 新潟市&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiT0FVX3lxTE55b21pWmJwd3g2TVk0alMyek41cmhURnMwbnJhSWxxdzJPbnE3R2hGUWFYZ1dNRUh6RS1IS3lHMUZ0RnZBS2szTTdXOGhrOGM?oc=5' target='_blank'&gt;「うちの子は勉強に向いている？」…親たちがこんなことまで、中国騒然 - 매일경제&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMibkFVX3lxTE8yZ3JXSk9PdXJaTTM3ZXh1S3pGWS1jVDJzaTJGWGZZVFFOUFdWdnNXWmZKa1dWSk1qUy0yNUJqRFAyTGw2dzJSVHVRZ1MwY0ZsSGZ2czR0T1doU1hYc3EyRWw2TFl6OUZRNTZXd2x3?oc=5' target='_blank'&gt;埼玉・杉戸町の養鶏場で高病原性鳥インフルエンザ 県内で今季初 - au Webポータル&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZZmxES2czWENnUkdiWW5HQVdRc1hfSTk0X1Axc1NUQW1GektMTHJqdzhicHI5elBQSi1uWDhOUmF5YWNONFlMRzlVbkMzLWtmRnhIZThxbG0wZw?oc=5' target='_blank'&gt;AOA Dx CEOオリアナ・パピン＝ゾグビ氏「卵巣がんは『沈黙の病』ではなく見逃されている——250マイクロリットルの血液検査で早期発見を目指す」 - BigGo ファイナンス&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fdkl0VHl2TVFtZTN4bUNic3RjYXRKS3R2RFZocGpjOWJiaFhRa0dfMHdHOTBlNlZmTUlQNmlGeDhuZ3ZOd0hVeU5rS3ViZDhIdlZvckN3WWNadjdrU0h3aEZ3?oc=5' target='_blank'&gt;遺伝子検査「Genovision PGx®」の結果を、 ミナカラのオンライン服薬指導で活用できる取り組みを開始 (2026年12月2日掲載) - ライブドアニュース&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iWUhfWkpQcTV5NzBwTjJGOW42Zkt1V01lY3pFckl3T2l1OUczMXFHWDF2aS02YVRDNnpERk1pVnoxcXFFYUtidDd6SWNtRlp2MDU0QlR0RnN5M0pZN0E?oc=5' target='_blank'&gt;「血液検査」でわかる生活習慣病はご存じですか？ 高血圧や糖尿病のリスクも (2026年12月1日掲載) - ライブドアニュース&lt;/a&gt;</description>
-      <guid isPermaLink="false">news-medical-1796227417</guid>
-      <pubDate>Wed, 02 Dec 2026 16:03:37 GMT</pubDate>
+      <title>🏥 医療・ゲノム・病理・検体検査 [05:31]</title>
+      <description>直近に新規のニュースはありませんでした。</description>
+      <guid isPermaLink="false">news-medical-1796329875</guid>
+      <pubDate>Thu, 03 Dec 2026 20:31:15 GMT</pubDate>
     </item>
     <item>
-      <title>🗾 地域ニュース（和歌山・大阪南部） [01:03]</title>
-      <description>- &lt;a href='https://news.google.com/rss/articles/CBMie0FVX3lxTFBsYmJqRml1aVFUMEI2ZU9renVvQkZzbGdLamhVZzAtSGdRWHFBb1NaYmF0MndRcEc2emdwMTJ5aUdFOThIQ2lpdU5udUd6Q3YzRFhsVWV1VFIyNnBoRk4xRXNzYm1YMTVrakVhWlhoc1JYbkVfdjRzUFE4UQ?oc=5' target='_blank'&gt;令和8年度泉佐野市・ブラジルマリリア市絵画交流作品募集について - 泉佐野市&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tZFNJc2dSMXdvMUxLV25mVEQ0WUJ0ano3Uk9zaEFid2hTX2UwU3FTSjFpQlZKVGxYYkpuVzUtQXp3R1FPalZXS0FGbU9vay1jYzk0?oc=5' target='_blank'&gt;和歌山県の雨雲レーダー(予報) - tenki.jp&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CalIwUFhEZzlTX1ozdUlKRXZoMTJSdE1MNUMwVDhRNVpQc2w3cFJncWM4alc1N2N6ek83a2hOZjUwcldQQjRvSXNKWnl3X28?oc=5' target='_blank'&gt;リーバース全国へ 和歌山県大会で優勝、中学生バスケ - AGARA 紀伊民報&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwVXU5Rk5GYURweUF4d0FObUwydUVhUkhJQld4Y2hWcG1oME1pRFNFclBiaTVMNDNWOEtzVExrSVNWZkd0Yld0ZXhra2FFVU1NQVhxSmRGM056T1NUdnJ0Mm84dGhObWlh?oc=5' target='_blank'&gt;Stars☆５度目の優勝 軟式野球和歌山シリーズ - わかやま新報&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOd21EbTUyUTlVS05ubml1Q2Flb05hX1hBbjZmYzM5bU81WEx6dGJvTVNaWXdtUzlEa3NhNUhRR2IxTFBZOGlzSkZ3MEVqSXl6aVhTZXNXVQ?oc=5' target='_blank'&gt;「海洋ごみ削減会議 in和歌山」のフライヤー - 和歌山経済新聞&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE8zOTQzdjRtOFhwTGx2TjFiTHBsQXJfYTlnRElRSEVNbnNyRU9KQ2ZDR2UwYXpRLWo1YXVlUms1V2t6TkZ5ZnF0Z0p3aWxuR1NJUk9MWjMtbGpvMDk5NHM4YWlNQ2F6Q3kyTUVqVWVxcFc1T3AtY3ZYS2JvVkthNkk?oc=5' target='_blank'&gt;和歌山の「中村家住宅」「高野山大師協会」などの7件、国登録有形文化財に 文化審答申（産経新聞） - Yahoo!ニュース&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjWU5YMEtkMG1rU1RteDBFQ3NjbktGYnJVZUhsUkZMWWIzSXdKaDRsemRUVldYR0JVT1pUdDJBQl9PWjZDZy1jcThMalFUdlNsTjQtSkhBVVdxWWNERlJ6bjZqdWFLTnM?oc=5' target='_blank'&gt;ハンドクリーム寄贈「ありがとう」 和歌山盲学校の生徒が感謝届ける [和歌山県] - 朝日新聞&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMidEFVX3lxTFBwZ0daaEVzQTRpZmdjZ21lMElLZFFzek9yX2tmdWliazJnbnpfYWNJblM2bS0wcVR6NS05ZnpRZ001TmxLQWE5MlhiajdDeHE3QzdlZzBTaS14VnZhTkF1RkxZN1JsM1BLUGZ5WV9fWTVzZGR0?oc=5' target='_blank'&gt;ENEOS、和歌山製造所の国産SAF製造事業への投資決定 - ニュース - メガソーラービジネス plus - 日経BP&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMickFVX3lxTE41QzlvYTB3TVg5MTBQc051ZGdrNVJDVk54OFhEUXB1Q2ZkTEZoS2pkWGlnUndfLXlka3M0OFU1VGJDdElPQV90Z2wzdUk4c0x3Sy1BbzhFLUxob3hVR3JiUlgtZ3NFN25qRnlfN1NnRUVxUQ?oc=5' target='_blank'&gt;国内最大規模となる次世代航空燃料「ＳＡＦ」の製造拠点を和歌山に建設へ…エネオス、製造所の一部施設撤去後に着手 - 読売新聞&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0TlVzaC1hLWt5VlBZVHRicFdkRTgyMl91Y2NHNjJ4Y09tbkhqOFVidGVrcDlDc0RWazV2Ymx0ZDQ0djZoTDR4Tk94VExMRTlvdm5vbVZhZw?oc=5' target='_blank'&gt;浜の宮海水浴場で清掃活動をする子どもたち - 和歌山経済新聞&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xaG9LX0FKak8xUzZ4MWNXSDVQV0Nid19sOUVLZGhFNjRhaUhLczd2SHg2VUhpdDVPclRKRHFaY2Iwc0lCaHpFWkxCNE5SakJUMzc5eGZkWQ?oc=5' target='_blank'&gt;和歌山県の過去の雨雲レーダー(2026年12月01日) - tenki.jp&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE5mOGNJTUNieHdRbURORWJwUHlLVGNKZHRDejB5a0g1QlVJYWR1R25SeDdmRGVWSFlmMG91SGpkSHI5WWVBZVoyQTdGNXlxc1RBejc4YXRtRzNqNF9MTEpoRmsycnV6M2dOY0x0WXJBcEc1bkNJMDVObkJTWkRzeGM?oc=5' target='_blank'&gt;ENEOS 和歌山製造所でSAF投資決定 国内最大年40万㌔㍑、宮崎知事期待（産経新聞） - Yahoo!ニュース&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xVEFaSS1vQkRXdWpkRVZGSXk3cHVscm5LWkdBeW9MZVdGbm1LajVzMEwtdzVUdlRUcGVIMDRxNjktQnFRV1dXVmxFeTdyQzg?oc=5' target='_blank'&gt;クビアカの早期発見を 県うめ研究所員に聞く、和歌山 - AGARA 紀伊民報&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjZE5mQzE4SXY3cVJHaDRDU2dLZG91Szl4d2ZVWFpBWUJfYVFIb2RtRURfcG1Rbndqd1J1NjFDQjVNaTU4QUd1U295amlIdnFFQU1xbl9R?oc=5' target='_blank'&gt;ロッテの西川は１億円 プロ野球 - 和歌山経済新聞&lt;/a&gt;
-- &lt;a href='https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WTGdlMXpoUTNQODU3dzdkZ2cyMzZDMVFMSkVod05qTjJZbng4bHBHQzZOMEtKZzF1NkI5SG1JYndDWFFLR00xNnUtZ3hZOTQ?oc=5' target='_blank'&gt;特産レタス 児童が収穫 発祥地・和歌山県すさみ 学校給食の食材に､ - AGARA 紀伊民報&lt;/a&gt;</description>
-      <guid isPermaLink="false">news-local-1796227417</guid>
-      <pubDate>Wed, 02 Dec 2026 16:03:37 GMT</pubDate>
+      <title>🗾 地域ニュース（和歌山・大阪南部） [05:31]</title>
+      <description>直近に新規のニュースはありませんでした。</description>
+      <guid isPermaLink="false">news-local-1796329875</guid>
+      <pubDate>Thu, 03 Dec 2026 20:31:15 GMT</pubDate>
     </item>
   </channel>
 </rss>
