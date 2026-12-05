@@ -1,26 +1,68 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0">
   <channel>
-    <title>Daily News [05:31 JST]</title>
+    <title>Daily News [11:24 JST]</title>
     <link>https://github.com</link>
     <description>AI・医療・地域ニュースの自動一覧フィード</description>
     <item>
-      <title>🤖 AI最新トレンド [05:31]</title>
-      <description>直近に新規のニュースはありませんでした。</description>
-      <guid isPermaLink="false">news-ai-1796329875</guid>
-      <pubDate>Thu, 03 Dec 2026 20:31:15 GMT</pubDate>
+      <title>🤖 AI最新トレンド [11:24]</title>
+      <description>- &lt;a href='https://news.google.com/rss/articles/CBMickFVX3lxTE5yMEFYOVAxUTJfYUlxZXBZMHZndnFVcU9wRnFpMDJBNG5tb0RHMFVyM0F1Um1ST01xMHl1MmEtdVVaUnpfQU5jNm1wRVRhcHVYOXc5WDlsV1M4S2VPd0NKd0JGMXk3Mlp3TTU1YUxpRGI0Zw?oc=5' target='_blank'&gt;MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？ - ITmedia&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMibEFVX3lxTE1TSy10TUVZNHF2YllZb2tjYmpCajBwUk1UUG1abFNzSHpoWWNHZEhtR05Md09JMXVNYzdmNDVGZUNZejkwQmlPWkVuVmEtMkpQU3Y2Wm1ZTFduTmxqSVo1ejBQWG5TeFRwWXFQRw?oc=5' target='_blank'&gt;Gemini 4 Argon、早くも「サポート終了」 12月15日以降「Carbon」にリダイレクト（1/2 ページ） - ITmedia&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE1Mb1AwMEU3STYtaW45UWxkcjdNVE1YQjJwQ3IyZDdSUXNLRDhGUUxPZ2N6ZTJRYzJFd21Kd1lKX0czd3BXcmprX19URnlEUXpSd2FReTRVS2VKSUFwc2ltSU9XbVVzS0Z0TFhQcmZ6Mmx6Zm54Zm80M1hJS2p3UXc?oc=5' target='_blank'&gt;ClaudeがApple Watch対応 手首で会話やアクション承認、ツール使用にも対応 iPhoneなしでも使えます（テクノエッジ） - Yahoo!ニュース&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE1tVkQ2b1FNZ3phSFlZSTdId3JEQ1JkdXhtaWdXUERCTXZNZkNoMWZnWlBrbDdORDlZdGI5blUwNUptNTJ4UF9ya0ktdWVfUU80UFQ0Z3VFTzUzVjhIcTVlRHJUMkxVbEM3V2MzZ0M4ZEhSR2tydEk3ZkZMcGRFWG8?oc=5' target='_blank'&gt;ChatGPT、指示がなくても動くAI「Dots」をPlusプランにも開放 Museに対抗 - Yahoo!ニュース&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WMkRUeTVVM2dEcXRtSVRHUk80NEVqN0ZKTzRGSnVMSmZPMkVUZDMxNWdYYkJZUGFWRW1oc2hueGtqVUl2N2Nrc3RDVmxTQU04dE5jUWktZ3lQamxYMTVmNHNMZTJXQQ?oc=5' target='_blank'&gt;ChatGPTでSalesforceの業務フローを実行 権限や承認はどうなる？ - キーマンズネット&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiZkFVX3lxTE90UTZIRXRaNi1Wb25XZnFaMERTZDdySW5ZQlpLWmtpNXlfZHZlN0JBS2d3TmV1OVdNUGNlc0RERXR6bWRnc1FqQVNZWGhxS2JwR0tOYVJDWjVfdnlneVFYT0hlNS00Zw?oc=5' target='_blank'&gt;雑な指示でもOK Claude Codeを自分だけの「常駐エージェント」にするには？ - キーマンズネット&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE92UU44TEhxRG1XSUE3U2hvYU9LRHFBNktnVDBWNVg1WF9SbEZMbmI0VkwyTnpKdTl3S2g4SlJlWHQxcFQ2OGt1aTFQUzNEU1ZYQk8xNWRGVlJ0MXk1a2RDNC1PdEloT0xDUlpyT2FQLUJmZlNrenhSLXpXMXR3Zzg?oc=5' target='_blank'&gt;「Claude」が自社データセンターで動くように Anthropicが初のオンプレミス提供 AWSとタッグ - Yahoo!ニュース&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMickFVX3lxTE9EX3lTZ2hlLVJLVGhSZ1o2MmlKcVQwSGthNkJHam02dEttMXg0WjFYaUJaQzRPVW1aTDcxS0V6dTc0QzhwMDN1RG56ay03ZkNBRHFJM0tPOTYxUk1iUHh4bVlqX1lnYzlMSy1jd2oxYUNqZw?oc=5' target='_blank'&gt;SpaceX傘下のAIコーディングツール「Cursor」が「Grok Build」に刷新――AI製品群はどうなる？ - ITmedia&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE1LVzk3SDgybXlya1VkdG9IRWJGaUUwdzBUVVhQMTE0d0QyS3FrNkU3WENTWVgzTkt5V2p6M2pXSlJpblVrX0ZiQTJPT1lJbjdCV2RMb3dFUmFSVEFJUnhFUnFJcWlJLUowUHhpYWNpQW0yZzl4TG1OdVAyWXFBb1E?oc=5' target='_blank'&gt;Google、「Gemini 4 Argon」を「Gemini API」で非推奨に ～一般提供からわずか2カ月（窓の杜） - Yahoo!ニュース&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMicEFVX3lxTE1weTRsM3dsQVV2N1Z2d05zbUJfRUt6MW9tbUpjcmxsa2pHekowOGstb1Z2UW1qTHhDZ25SQ0xMTmM3MWtPc2RSdE9XWDJsb3dYbEdtcDZZYTVqdWpFVVkxYnZlOWx0cXA2WmNuczljdVE?oc=5' target='_blank'&gt;Claude発見のPQC弱点、実用化難度は「銀河系レベル」 うわさに振り回されずに備えたいこと：暗号切り替えの現実解 - TechTargetジャパン&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE5yV2ZHbDFsMnJPS2ZNWGRsdHhLOG5OdkRGMEcwNm1oRWdxTmk1d1lIQkRQUU80Z0daRFllV0h6aEVYVWxuUkloYTdoUHN4ZDdQbGJXTXZ6MDl2TFVyUzVaOUlOLThkS1N0TGVMSXYzUGc0ZGNoNDhSeUQ3MHZrXzQ?oc=5' target='_blank'&gt;「Claude」がApple Watchに対応 対応機種と利用方法は？ - Yahoo!ニュース&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE01OHRSaWhQaVA0OXlWQ2dVTks3YTN1NnZTMEJ4c3NwMDRmSkg5Zm1Hei1BOU1hVG5hMUM3YlVVazFkWUpNcnBEM3BVaHJDY1FpZmt6QVBFMVhjSTFRMEZEUlJtT0xFdElTcXpZWURKQVVMb0pEckxobWd3OFhDQWM?oc=5' target='_blank'&gt;富士通、LLMを最大10倍高速化する新技術--業務利用で実証へ - Yahoo!ニュース&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTFBRU0Z0M2tTMTJWR1hUV2ctcVQ4bXRIT25PbHFKZENfcWJIT3NYTzFVbHh0Mm43M2QwdFNBVjFZZWtKNEdEQ2gteTVBRTVneTAtY1RoWkQ5RVJpX1FBQXFxZm5QZ3cyX01vSXJxZ240TFA0NVVwS0NtMWRodzRVQ0k?oc=5' target='_blank'&gt;NEC、「Claude Code」を使ったモダナイゼーションサービスを開始 - Yahoo!ニュース&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE50RWRvZ0lKc3NOeUZoRmhtNmVfV2dYc2ItU3FQNWQwZXV4VmF4OEgzZGNBU3U3bGlkRnhtaUVFWUhBY201Vm5TbFhhUHRkcjRldk96YnFaSF9ZUWM0MGhxQWQtWUV2N3hPR19pbFQtZFFnN1pkUHJIc3ViYjhXMlU?oc=5' target='_blank'&gt;「何が悪いねん」埼玉・戸田市議の生成AI画像拡散が物議も本人は開き直り…“イメージ図”と強調もSNS疑問の声【馬喰町駅突き落とし事件】（女性自身） - Yahoo!ニュース&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE1RcVZFODRGVkltMGlwVEh1RTFxcHpORDhCaHZZVHgwZ2lnWjBmc3JNRHNUamRpQi1aYjg0bjhnVnRpY1g0dTVRZ2hEYlpuTTVqTEc3Ny1Dc2NNX05pTzVHXzJKT2JtdDVKMS1vWFdLS1NhU05LMlpQQUxTcloydGs?oc=5' target='_blank'&gt;テイラー・スウィフトさん、生成AIから音楽を守るため「必要なことは何でもする」 - Yahoo!ニュース&lt;/a&gt;</description>
+      <guid isPermaLink="false">news-ai-1796437467</guid>
+      <pubDate>Sat, 05 Dec 2026 02:24:27 GMT</pubDate>
     </item>
     <item>
-      <title>🏥 医療・ゲノム・病理・検体検査 [05:31]</title>
-      <description>直近に新規のニュースはありませんでした。</description>
-      <guid isPermaLink="false">news-medical-1796329875</guid>
-      <pubDate>Thu, 03 Dec 2026 20:31:15 GMT</pubDate>
+      <title>🏥 医療・ゲノム・病理・検体検査 [11:24]</title>
+      <description>- &lt;a href='https://news.google.com/rss/articles/CBMigAFBVV95cUxNeTRCS2l6dXF1SXNzVUwtOG9CN1VRdnN5SFRFV3BYMnFHZkMwNHc4UmdvTWVOUnQtazlmVXhvSGJvaEFhbzJWN0JkVHVoZmM4ZkJZMm90ZHpSaG1Dc0VlTGV5cThyS0RkMUdWZUMxOENKMEwyRXBZX3prTkkzMWtYRA?oc=5' target='_blank'&gt;［あんずちゃん］血液検査と今後の療養について - クラウドファンディング - READYFOR&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwZHFkOEo0T1B5Y2hmcUxucUlyd0Rjc0sxNVE1eWtzQ1N5UEtIYUxLdWdIZ19Id0tuQjl2RjV4YjRSUDRxVE8ybHFCSkpCSHdTU3otc2VtNmxCazk4LW5GUTM1Q1o?oc=5' target='_blank'&gt;県臨床検査技師会 中島氏に推薦状 山梨県知事選【政治・行政／山梨】 - sannichi.co.jp&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtRDBTSVlHVVdCVDM5NUM3ZHhBV1hmMkdxOC0wOXVNVTVsNmp1R0RXSXBvOXlnS3RmY1JSUzVLQW5VVWdON1YtOXhaNllqZm8?oc=5' target='_blank'&gt;ヒト眼の病理モデルの世界市場（2026年～2032年）、市場規模（結膜病変モデル、角膜病変モデル、その他）・分析レポートを発表 - Newscast.jp&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMingFBVV95cUxPRXpNSXhXSDBxQUx5QlZyU1haN0dpakJHQlFaZFVObENMVURkZDh5SkF3cTZacXBjVjJ3YzNfQ2NDUzROR1dZWlFjOXJqNGo4SThKQ2tPemU0WVBEOUFYWXlCWHFFc1hHaVpvV2t3MWxoU2xJVGFVUHlDMFB0clY0Z1h0aXZnUzREb3JZSUhhX3NuZ1prTldCTW5GQktfdw?oc=5' target='_blank'&gt;Skanska、Sutter Healthと7,200万ドルの臨床検査ラボ契約を締結 - Securities.io&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LajkzejI4QXVyMVNxcGwxREpNeENBN1JNaXJYRU5GNVRjRDVfaF9NdVRQdF9GZVY1ODNSQnBUTmRDUWtNZmNLWnpqTGxzenhNUExONlI1cmZ1ZkIwOGEtX1dYbUtYVkk?oc=5' target='_blank'&gt;元SKE48矢方美紀、10センチの腫瘍が見つかり手術 病理検査の結果を報告「悪性ではなく」 - 山陽新聞&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KMzVSOW52dXhmQnloZnkzdEpMZkJMd2Iwb3JfaU1mcFY2cXJNY1lhMllFVGdndXpldGl3U2o4a3lUckNBZmYtdVVvTlpiQQ?oc=5' target='_blank'&gt;薬の効きやすさを調べる遺伝子検査、薬をもらうときの相談に活かせる？NTTとミナカラの連携 - DXマガジン&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMilAFBVV95cUxORXRFSlZYc1pJWWptZ3NpcUViSllTYTNtMmx6ak9uZmg4Zm80SXQ4OGFlRkgzVDd6bVJsdUItdzZtaTVwdms5RE5XSDBZOEptYjd6clhkQVlIQjlNb1A2TjlmeEQ0cHd5eXdzQ0FhcGVIYV82YXhGN0xyOENJODZwQTdjcW1ZOHdyOGI2VmpnX3NjVWE00gGUAUFVX3lxTE5FdEVKVlhzWklZam1nc2lxRWJKWVNhM20ybHpqT25maDhmbzRJdDg4YWVGSDNUN3ptUmx1Qi13Nm1pNXB2azlETldIMFk4Sm1iN3pyWGRBWUhCOU1vUDZOOWZ4RDRwd3l5d3NDQWFwZUhhXzZheEY3THI4Q0k4NnBBN2NxbVk4d3I4YjZWamdfc2NVYTQ?oc=5' target='_blank'&gt;アルツハイマー病、血液検査で早期診断へ　治療の適期確保 - Chosunbiz&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMidkFVX3lxTFBZU3lTSEFYT3ppZEVwRGlYakhUNnBYaWFiZjhyTmR5VWhTTkVrQnA2Um1uX3JDenV5cGVscmNWVlN6Y250aGFCampqZHMtRVd1c3J3T1h6UjBQOVBVOE1MdGpOYlFOTDllaHdMcHRjeHJIQjdqdlE?oc=5' target='_blank'&gt;株式会社ISTソフトウェア、医療情報・臨床検査・医療機器の3領域における開発実績と強みを紹介する「医療ソリューション」 - ニコニコニュース&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMipAFBVV95cUxNQk8wc1VUaEc3TlhsLWxJRC1fV0pXb2NRM2pSaXlOUjNOVFNzTzg1dGtUUHpGZnZZaW1tMlBVUVdOQTVxcHpEOVVTRzRnb3JZelRRNFJ2T1ZNN1Y1MjUwRnFmb1RScUh2VWhhckloSjJydFFWTldIRXZzdUxwVVIyMlRQVTYxWkRzTHFzX2pjWXo5cHJVNEtxbzA3Y1pfOXNCVjJmYQ?oc=5' target='_blank'&gt;アリーナ・サバレンカは男性なのかと聞かれたエリナ・スビトリナ、遺伝子検査に言及 - Mezha.net&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMibkFVX3lxTE5CTkZmNVg0RkFnRGdGWkZBU1VFMXhtU2QwU1NoeTI5QlZoUGt1YXdma0N4cDN4cTU5UV9BU3hheFM2Y0NSeHkta1YwZ1loSW1qQlZBem0yVm50eTRQSU1nMXhhSGo4MERJZVd6Zm1n?oc=5' target='_blank'&gt;ジャガー横田、大腸腫瘍の手術を報告 夫・木下博勝氏「進行がん間違いないと思った」 - au Webポータル&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMieEFVX3lxTFAwbWZmeFFNOXhHempMaDR1S3pxY0VIUy1xTlRNOFE4X0dRMEs5d2UwSFJ0MEVCTUR3VmlwRnNJZjJuTTk0blJrMFlXR2YtcUVvR3RUY25venM1Q0NDN3NPdFJ2ZFFEN29xU0lzWWJray1tazhrS2l3QQ?oc=5' target='_blank'&gt;医療現場から高い関心！「ISO 15189の真の価値」を解説したWEBセミナーを開催。見逃し配信の受付開始！ - RBB TODAY&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMib0FVX3lxTE9CWXVKVTFqeHBEUTRxdEJISEh3VW5kdG5sSHh3eElUZ3NDQm44UGJmX3Jjd3piNktQVGZxTUQ0ZzRzSWNiRFYyYVd2NTBMbUZCcTRmd1phdnAzVk8tQnpwcXo5Um1JWDZIS0plY1l5TQ?oc=5' target='_blank'&gt;我が子の才能を探るため、遺伝子検査やAIを利用する中国の親たち - ニコニコニュース&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMivwFBVV95cUxQNUZfNmlBblpPMmVCNERRNmRRN2prdE5rTnFVVTRUSXRiZFNJaGEwaHJYaVlXMzlERjNTQ1dKWVpaMEUteTJaWElRYlRJdUIwcWNVc0o0dHZGMFRNaHIyRUxSMUxDelROVk9pczhCYUlEUWMxWjRDMEQ0SHhVUldKMDQwcTZNa28yMDVLUlVEUEk5WkhNY01xb3pGazY5SnA5UzBSNnhsMENabmZiVEthMkpHNkFHU29CdUU1V1F5Yw?oc=5' target='_blank'&gt;情報が不完全な殉教者の遺骨を特定するための、経済的および技術的基準に関する新たな規制。 - Vietnam.vn&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zNWo3VXZGd2RKcThYNzRGdldVTk9kM09IREZhcTJNOFhEdDY0YUVCcGd0LVJ0M0sxUFJHQlpuNVRjeGFCS0JaSmJLTjkzWXV6S1EyR20zNDVGWTlUWjRmQ2p2bw?oc=5' target='_blank'&gt;血液検査前の長時間の絶食は不要か…12時間空腹でも結果に大差なし…血糖値・中性脂肪は例外 - 재경일보&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiO0FVX3lxTE52S1hGS1pscktXTVFoMTdXSGJKdWJ1T2REQWdrTlBhY3E4bVRPLXg1X3A4T080Sm10MFFV?oc=5' target='_blank'&gt;すいみんがく教室の鶴巳サツキ🎖☪️臨床検査技師Vtuber (@re3_swimming) on X - Howl.Link&lt;/a&gt;</description>
+      <guid isPermaLink="false">news-medical-1796437467</guid>
+      <pubDate>Sat, 05 Dec 2026 02:24:27 GMT</pubDate>
     </item>
     <item>
-      <title>🗾 地域ニュース（和歌山・大阪南部） [05:31]</title>
-      <description>直近に新規のニュースはありませんでした。</description>
-      <guid isPermaLink="false">news-local-1796329875</guid>
-      <pubDate>Thu, 03 Dec 2026 20:31:15 GMT</pubDate>
+      <title>🗾 地域ニュース（和歌山・大阪南部） [11:24]</title>
+      <description>- &lt;a href='https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSOVVNVEZ6bnBYdGI1dXNBUVpDQVByZ0JpVG9adWNJRjJHd1gxT3VuT2hyU1ZVMmJXcG5zRWtHVEYzTGpIT19iSzNmOFBTaGlENzlNRDNsTQ?oc=5' target='_blank'&gt;和歌山県の過去の雨雲レーダー(2026年12月04日) - tenki.jp&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE5OTTlYMzdaWTRFNEhhQlFjUXlwdWpzWWFHNFF0bUxwZnhOQmNEN1h4OGFNSFlmcExGNHYxMS1adGpQRUE0WGtUWjBSeERpaWozbFg1dlg0QWRwWFE1dC1QaVdiRlBiTTRsUlJXbmUzS3NSUmdOZFZkaksyczAxYTA?oc=5' target='_blank'&gt;来年の海開きは4月24日に、和歌山・白良浜海水浴場「本州最速」を前倒し（産経新聞） - Yahoo!ニュース&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiswFBVV95cUxONW95RDRPbU1DMzl1QzFXZHRHTUoxSW5iRFhiWnpaVXRkUWpHNmtZVmFqZGJNT1ItdVlvXzQ1cVRpOExkN3VjcnAyN0c1dHlmN1g2RHFULUNxTW5jbDhXVkF0Yzl2azd2WVQ0ZTFTSFhuaTRfNnlUOXZQNExMTVJJbTVkSk9RNFZQYkJlOFR4RHVYX0c3dU9Hb3FPVHhEeUplUEFvQjE3b28tUFdiWURucmtmVQ?oc=5' target='_blank'&gt;和歌山県教育委員会、Microsoft Teamsの設定不備で約2万5,000人の個人情報漏洩の恐れ ライセンス変更で閲覧制限が解除 - 合同会社ロケットボーイズ&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJSWI5eUpsZkpDWUpkTlNGamJjOFlsLXQ1Zy1oamhLMG5rZTR5TUhMNW5Vam5uZm0xYl9MV2NaUUtRUkNXRFZiM3FUdHNWb3BWTE1ySllaRUJoY3ZtRGRKcg?oc=5' target='_blank'&gt;【和歌山】ギネス認定160万球輝く〜 LED最多数 世界記録樹立 けやきライトパレード - ニュース和歌山&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JN1NQOWszR0pfaFpkR0NuVEg5aENIdzJwdkZEY1hhYkl2QnIwaTMydEVkOHVWMW9HQmtULXFqLWhLRV9rMDZtZWNtcHhaS2dBQVRuMEhB?oc=5' target='_blank'&gt;米地裁、ケネディ・センター閉鎖容認 - 和歌山経済新聞&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMigwFBVV95cUxQWi1DR2UxY1ZhOGxSckpGd2RMMG5kdXhDOWJuVWhpdXpuNUo0LXBlTXdEN1NFUnlFeVFRVm5OeVZXSXF0ZGxPYmZMd0ExOGFDQzNCU1NqQ0hPWGZzcGIwUnJ4dDVhWDdXTzhXYkRLUndYLWZrdHBIM080alFqdWRsVnVLbw?oc=5' target='_blank'&gt;新着情報“ＬＳLS500 Iパッケージ”2018年式ソニッククォーツ入荷しました！ - 中古車のガリバー&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiZkFVX3lxTE44aXg3M19UNXVDVW5HclpRX1V2dldldmlBRVNOWkNfek5YUUNyQzBnU3RIRVllWFJCNnkyWHJFS0dHUUR1TnVxdlBwYlJ4cFN4cHM1c3RzUUhzNjQzS2xkUlFKd005QQ?oc=5' target='_blank'&gt;和歌山県高野町 南海高野線と衝突のクマ、生きたまま車両の下敷きに…麻酔銃で駆除 - 読売新聞&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiakFVX3lxTE1YMTBjTV91VGZKYnhJaWdtcDJrNGhDSmxPYmU4RW5VeE85dUhkQU5QcFJQeC0tUkVWOElubVJhMm02dGVLNjd3c1lJQVU0ZDBLQmp3ZUFxdUdCV0ctZ09JOHdTRzdnQllJcVE?oc=5' target='_blank'&gt;阪神梅田本店食祭テラスイベント「ぎゅっと和歌山」が開催されました。 - 和歌山大学&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE1KNk53Qk9JMUJ5dGRoeExSVjZwUm5lUHg3VklfUTlzVm40U21UMklGbV9yNXViSE9RR0lFdWFwbGNGR0cxQVl1V0E0RkZtWGRwc3J6NGZsak9LdUxITkk0Zl9KcFZrVW1Lc2UyQS1faS1yOWFQa3N3eTNrNDhpTjA?oc=5' target='_blank'&gt;和歌山でクマと電車が衝突 乗客らにけがなし 周辺には複数の子グマの姿も 南海高野線は一時運転見合わせ（関西テレビ） - Yahoo!ニュース&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUYXJhNmJZdjBZOXhoNXZxWktwWjJUZENVNDM3UjBWV0ZsZDlzQkxJczZvSTVNeVlYU3JWc202UUF2RHVyTjA3clEzTlNTdVVEbi1uc25tUnVydw?oc=5' target='_blank'&gt;【和歌山】夢と希望のチューリップ描く 〜 和歌山高校 巨大フロアアート完成 - ニュース和歌山&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlJfU1B6cXYySkZzbHlkb3l3cTE0T0FnYVdtWm1VV0RDRVo0aUpYQ0JpN1NYLW5pMFd6eWhZTDdqVndRbWdXZlN4MUFNd2t2eFpDLW9naXlEbUhLVm9KbW0tcHJ1T1dJMmZiaUpWdEQ0Skw2d3pINTVsNVNqamRaZ0tBNA?oc=5' target='_blank'&gt;新着情報“ＮＸNX350h バージョンL”2023年式ソニッククロム入荷しました！ - 中古車のガリバー&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE1EQW1LdHF5ZVc4TkJUaXdQTnJudzFDZzR3ZkZVcXowVFB1ckV1MWVCMlZoQllPejlOVloyNUdkdVRWdTlNMGFZY3hZQ2I1MGZnc2ZBZXRrVkNNWXYtQU5BXzhUeWtENDk5b3lYSGFTOWtGYnluOWpyOHhlcjJhT0E?oc=5' target='_blank'&gt;路上で顔面を包丁で切りつける 殺人未遂容疑で逮捕 和歌山市園部（テレビ和歌山） - Yahoo!ニュース&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zMF96S044NC1vQXhFbzBPSDZDNzFXTGVWTW53Uk9tSk5WWDl3U2p5WlJfX3hiZDZULU95a05GTEVxN3hzU3NMampGRVM2VVZwT1dNRnJ4QWZ2dGdn?oc=5' target='_blank'&gt;【和歌山】国を越えつながる一日 〜 12月26日「世界民族祭2026」 - ニュース和歌山&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMiVkFVX3lxTE1faUhqZlhDdWEyVUVod2NKNml1OHljNWxvRUNVcldneFVfNnNqSHNpSnA2aGltWU1fTXIwd3JIMVBoWUlXRnk1b2FISm92aERLVU5ST2tB?oc=5' target='_blank'&gt;平和条約交渉「再開できず残念」 - 和歌山経済新聞&lt;/a&gt;
+- &lt;a href='https://news.google.com/rss/articles/CBMif0FVX3lxTE1PM2kwSlJ6d2N6eUF5UHREQnVNOURRbHdGUm4zOHBCa0ltY3phbnBiaGFvbldLdGhpdmhNMTNzT3czeXJwTEV0QTd0QjdpREpNd20tTVhSTWhfRU9KejdmQmlPblJmd2xzS1ItSWJWRm40dE9kcWdHR1k2YjJKYms?oc=5' target='_blank'&gt;「レギュラーガソリンが安い都道府県」ランキング！ 2位は「和歌山県（162.6円）」、1位は？【2026年12月3日時点】（ねとらぼ） - Yahoo!ニュース&lt;/a&gt;</description>
+      <guid isPermaLink="false">news-local-1796437467</guid>
+      <pubDate>Sat, 05 Dec 2026 02:24:27 GMT</pubDate>
     </item>
   </channel>
 </rss>
